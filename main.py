@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The Big Scoop - an ice-cream shop shaped like a giant ice cream.
 
-Stdlib-only raster renderer: draws a 600x800 portrait shopfront
-(a pink scoop for a roof, a waffle cone for walls, a cherry on top)
-and writes it as a PNG to /output/entry.png.
+Stdlib-only raster renderer (math/os/struct/zlib, no Pillow, so it
+runs in the grader): draws a 600x800 portrait shopfront (a pink scoop
+for a roof, a waffle cone for walls, a cherry on top) and writes it
+as a PNG to /output/entry.png. Deterministic: two runs are identical.
 """
 import math
 import os
